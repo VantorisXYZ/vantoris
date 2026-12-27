@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+ <defs>
+  <radialGradient id="bg" cx="72%" cy="50%" r="75%">
+   <stop offset="0" stop-color="#14384a"/><stop offset="0.55" stop-color="#0b1d2a"/><stop offset="1" stop-color="#050f16"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+   <stop offset="0" stop-color="#35bda5" stop-opacity="0.38"/><stop offset="1" stop-color="#35bda5" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef6f4"/><stop offset="1" stop-color="#9fb5b8"/></linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fe0c6"/><stop offset="1" stop-color="#1f9c8a"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#35bda5" stroke-opacity="0.06"/></pattern>
+ </defs>
+ <rect width="1500" height="500" fill="url(#bg)"/>
+ <rect width="1500" height="500" fill="url(#grid)"/>
+ <!-- faint large hex outlines -->
+ <g fill="none" stroke="#35bda5" stroke-opacity="0.10" stroke-width="2">
+  <path transform="translate(1180 250) scale(2.6) translate(-140 -130)" d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z"/>
+  <path transform="translate(1180 250) scale(3.5) translate(-140 -130)" d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z" stroke-opacity="0.06"/>
+ </g>
+ <circle cx="1180" cy="250" r="260" fill="url(#glow)"/>
+ <g transform="translate(1180 250) scale(1.05) translate(-140 -130)">
+  <path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="url(#hex)" fill-rule="evenodd"/>
+  <path d="M140 20 L235 75 L197 98 L140 65 Z" fill="url(#teal)"/>
+ </g>
+ <g font-family="Nimbus Sans, DejaVu Sans, sans-serif" text-anchor="end">
+  <text x="960" y="215" font-size="92" font-weight="bold" fill="#eef6f4" letter-spacing="2">Vantoris</text>
+  <rect x="840" y="238" width="120" height="5" rx="2.5" fill="#35bda5"/>
+  <text x="960" y="292" font-size="34" fill="#eef6f4">Sign only what you meant.</text>
+  <text x="960" y="340" font-size="22" fill="#9fb5b8" letter-spacing="3">INTENT MATCH  ·  TXT2TXN  ·  AI WEB3 TOOLS</text>
+ </g>
+</svg>

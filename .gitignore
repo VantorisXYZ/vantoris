@@ -1,0 +1,10 @@
+.data/
+node_modules/
+*.zip
+*.tgz
+*.bak*
+*.pre*
+*.key
+.env*
+deploy*.py
+srv.py

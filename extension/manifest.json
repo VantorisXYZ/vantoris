@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Vantoris Intent Match",
+  "short_name": "Intent Match",
+  "version": "0.2.0",
+  "description": "Checks whether a wallet request does what you meant to do, and warns about lookalike scam sites, before your wallet opens.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Vantoris Intent Match",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "intent-match.js",
+        "inject.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "phishing.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ]
+}

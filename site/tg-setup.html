@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Telegram bot setup</title>
+<style>body{font-family:system-ui,sans-serif;background:#07141d;color:#eef6f4;display:grid;place-items:center;min-height:100vh;margin:0}form{background:#0f2533;padding:28px;border-radius:14px;width:min(420px,90vw);display:grid;gap:12px}input{padding:10px;border-radius:8px;border:1px solid #2a4a58;background:#07141d;color:#eef6f4}button{padding:11px;border:0;border-radius:8px;background:#35bda5;color:#07141d;font-weight:700}#out{min-height:1.2em}</style></head>
+<body><form id="f"><h1 style="margin:0;font-size:20px">Telegram bot setup</h1>
+<label>Setup code<input id="code" name="code" autocomplete="off" required></label>
+<label>Bot token<input id="token" name="token" type="password" autocomplete="off" required></label>
+<button type="submit" id="save">Save token</button><div id="out" role="status"></div></form>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var o=document.getElementById('out');o.textContent='Saving…';
+fetch('/api/watch/tg-setup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:document.getElementById('code').value.trim(),token:document.getElementById('token').value.trim()})})
+.then(function(r){return r.json()}).then(function(j){o.textContent=j.ok?('Saved. Bot @'+j.bot+' is running.'):(j.error||'Failed.');if(j.ok)document.getElementById('token').value=''}).catch(function(){o.textContent='Failed.'})});
+</script></body></html>
