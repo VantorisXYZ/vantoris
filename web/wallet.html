@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="theme-color" content="#0b1d2a">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect an EVM wallet and review a separate message-signing step. A message signature is not a blockchain transaction.">
+<title>Choose a Wallet | Vantoris</title>
+    <link rel="icon" type="image/svg+xml" href="./vantoris-alternative-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        :root {
+            --ink: #09090b; --ink-2: #18181b; --ink-3: #27272a;
+            --muted: #71717a; --muted-2: #a1a1aa;
+            --wire: #e4e4e7; --wire-2: #f4f4f5; --surface: #fafafa; --white: #ffffff;
+            --blue: #2563eb; --blue-dim: #eff6ff; --blue-mid: #bfdbfe; --violet: #7c3aed; --green: #059669;
+            --grad-hero: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+            --grad-text: linear-gradient(135deg, #09090b 0%, #2563eb 60%, #7c3aed 100%);
+            --r-sm: 10px; --r-md: 16px; --r-lg: 24px; --r-xl: 32px;
+            --font-display: 'Syne', sans-serif; --font-body: 'DM Sans', sans-serif; --font-mono: 'DM Mono', monospace;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body); background: var(--surface); color: var(--ink);
+            min-height: 100vh; display: flex; flex-direction: column;
+            -webkit-font-smoothing: antialiased; overflow-x: hidden;
+        }
+        body::before {
+            content: ''; position: fixed; inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+            pointer-events: none; z-index: 9999;
+        }
+        nav {
+            flex-shrink: 0; height: 60px; display: flex; align-items: center; justify-content: space-between;
+            padding: 0 24px; background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--wire); position: relative; z-index: 5;
+        }
+        .logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
+        .logo img { width: 30px; height: 30px; border-radius: 8px; object-fit: cover; }
+        .nav-back { font-size: 0.85rem; font-weight: 500; color: var(--muted); text-decoration: none; padding: 7px 16px; border-radius: 100px; transition: all 0.2s; }
+        .nav-back:hover { color: var(--ink); background: var(--wire-2); }
+
+        .auth-stage { flex: 1; position: relative; display: flex; align-items: center; justify-content: center; padding: 48px 20px 64px; overflow: hidden; }
+        .orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.5; pointer-events: none; }
+        .orb-1 { width: 500px; height: 500px; background: radial-gradient(circle, rgba(37,99,235,0.15) 0%, transparent 70%); top: -120px; left: -80px; animation: orbFloat1 18s ease-in-out infinite; }
+        .orb-2 { width: 420px; height: 420px; background: radial-gradient(circle, rgba(124,58,237,0.12) 0%, transparent 70%); bottom: -100px; right: -60px; animation: orbFloat2 22s ease-in-out infinite; }
+        @keyframes orbFloat1 { 0%,100% { transform: translate(0,0) scale(1); } 33% { transform: translate(40px, 30px) scale(1.05); } 66% { transform: translate(-20px, 50px) scale(0.95); } }
+        @keyframes orbFloat2 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-60px, -40px) scale(1.08); } }
+        .dots { position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(0,0,0,0.06) 1px, transparent 1px); background-size: 28px 28px; -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, black 30%, transparent 100%); mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, black 30%, transparent 100%); pointer-events: none; }
+
+        .auth-card { position: relative; z-index: 1; width: 100%; max-width: 460px; background: var(--white); border: 1px solid var(--wire); border-radius: var(--r-xl); padding: 40px 36px; box-shadow: 0 12px 40px rgba(0,0,0,0.07); animation: fadeUp 0.7s ease-out both; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+
+        .auth-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: var(--blue-dim); border: 1px solid var(--blue-mid); border-radius: 100px; font-size: 0.8rem; font-weight: 500; color: var(--blue); margin-bottom: 20px; }
+        .auth-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--grad-hero); }
+        .auth-title { font-family: var(--font-display); font-size: 1.7rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 10px; }
+        .auth-title span { background: var(--grad-text); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .auth-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.65; font-weight: 300; margin-bottom: 26px; }
+
+        .wallet-list { display: flex; flex-direction: column; gap: 10px; }
+        .wallet-opt { display: flex; align-items: center; gap: 14px; width: 100%; padding: 15px 16px; background: var(--surface); border: 1px solid var(--wire); border-radius: var(--r-md); cursor: pointer; font-family: var(--font-body); text-align: left; transition: all 0.22s; }
+        .wallet-opt:hover { border-color: var(--blue-mid); background: var(--white); transform: translateY(-2px); box-shadow: 0 10px 26px rgba(37,99,235,0.07); }
+        .wallet-opt.selected { border-color: var(--blue); background: var(--white); box-shadow: 0 0 0 3px rgba(37,99,235,0.08); }
+        .wallet-opt:disabled { opacity: 0.55; cursor: not-allowed; transform: none; box-shadow: none; }
+        .wallet-icon { width: 42px; height: 42px; border-radius: var(--r-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; border: 1px solid var(--wire); background: var(--white); font-size: 1.2rem; }
+        .wallet-icon img { width: 26px; height: 26px; object-fit: contain; }
+        .wallet-opt-body { flex: 1; min-width: 0; }
+        .wallet-opt-name { font-family: var(--font-display); font-weight: 700; font-size: 0.95rem; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; }
+        .wallet-opt-sub { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+        .wallet-tag { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 2px 8px; border-radius: 100px; }
+        .tag-detected { background: #d1fae5; color: var(--green); }
+        .tag-popular { background: rgba(37,99,235,0.12); color: var(--blue); }
+        .tag-optional { background: var(--wire-2); color: var(--muted); }
+        .wallet-check { width: 20px; height: 20px; flex-shrink: 0; border-radius: 50%; border: 1.5px solid var(--wire); display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+        .wallet-opt.selected .wallet-check { background: var(--grad-hero); border-color: transparent; }
+        .wallet-check svg { opacity: 0; transition: opacity 0.2s; }
+        .wallet-opt.selected .wallet-check svg { opacity: 1; }
+
+        .btn-primary { background: var(--grad-hero); color: white; border: none; padding: 14px 26px; border-radius: 100px; font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.25s; width: 100%; margin-top: 24px; }
+        .btn-primary:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(37,99,235,0.25); }
+        .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+        .btn-primary.loading { pointer-events: none; }
+        .btn-primary.loading .spinner { display: inline-block; }
+        .spinner { display: none; width: 15px; height: 15px; border: 2px solid rgba(255,255,255,0.4); border-top-color: #fff; border-radius: 50%; animation: spin 0.8s linear infinite; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* status / error banner */
+        .banner { display: none; align-items: flex-start; gap: 9px; margin-top: 18px; padding: 12px 14px; border-radius: var(--r-md); font-size: 0.82rem; line-height: 1.5; }
+        .banner.show { display: flex; }
+        .banner.error { background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; }
+        .banner.info { background: var(--blue-dim); border: 1px solid var(--blue-mid); color: var(--blue); }
+        .banner svg { flex-shrink: 0; margin-top: 1px; }
+
+        /* connected / sign-in step */
+        .connected-chip { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--wire); border-radius: var(--r-md); margin-bottom: 4px; }
+        .cc-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--grad-hero); flex-shrink: 0; }
+        .cc-body { flex: 1; min-width: 0; }
+        .cc-addr { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 500; }
+        .cc-meta { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+        .cc-live { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(5,150,105,0.15); flex-shrink: 0; }
+
+        .step-note { font-size: 0.78rem; color: var(--muted); line-height: 1.6; margin-top: 16px; text-align: center; }
+        .auth-hint { display: flex; align-items: flex-start; gap: 8px; font-size: 0.76rem; color: var(--muted); line-height: 1.55; margin-top: 20px; }
+        .auth-hint svg { flex-shrink: 0; margin-top: 1px; }
+        .auth-alt { text-align: center; font-size: 0.82rem; color: var(--muted); margin-top: 18px; }
+        .auth-alt a { color: var(--blue); font-weight: 600; text-decoration: none; }
+        .auth-alt a:hover { text-decoration: underline; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 480px) { .auth-card { padding: 32px 22px; border-radius: var(--r-lg); } .auth-title { font-size: 1.5rem; } nav { padding: 0 16px; } }
+    </style>
+  <link rel="stylesheet" href="./vantoris.css">
+</head>
+<body>
+
+<nav>
+    <a href="./index.html" class="logo">
+        <img class="vantoris-wordmark" alt="Vantoris" src="./vantoris-alternative.svg" width="142" height="46"></a>
+    <a href="./login.html" class="nav-back">← Back</a>
+</nav>
+<div class="project-note" role="note">Sepolia testnet only · use test ETH. Vantoris never asks for your seed phrase or private key, and your own wallet signs every transaction.</div>
+
+<div class="auth-stage">
+    <div class="dots"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="auth-card">
+        <!-- STEP 1: choose + connect -->
+        <div id="stepConnect">
+            <div class="auth-badge"><span class="dot"></span> Connect Wallet</div>
+            <h1 class="auth-title">Choose your <span>wallet</span></h1>
+            <p class="auth-desc">Vantoris currently supports Sepolia only. Connect a browser wallet set to Sepolia; you review every transfer before your wallet asks you to confirm it. WalletConnect is not available yet.</p>
+
+            <div class="wallet-list" id="walletList">
+                <button class="wallet-opt" data-wallet="metamask" data-method="injected" data-name="MetaMask">
+                    <div class="wallet-icon">🦊</div>
+                    <div class="wallet-opt-body">
+                        <div class="wallet-opt-name">MetaMask <span class="wallet-tag tag-detected" id="mmTag" style="display:none;">Detected</span></div>
+                        <div class="wallet-opt-sub">Connect using the MetaMask browser extension</div>
+                    </div>
+                    <div class="wallet-check"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                </button>
+
+                <button class="wallet-opt" data-wallet="coinbase" data-method="injected" data-name="Coinbase Wallet">
+                    <div class="wallet-icon">🔵</div>
+                    <div class="wallet-opt-body">
+                        <div class="wallet-opt-name">Coinbase Wallet <span class="wallet-tag tag-optional">Extension</span></div>
+                        <div class="wallet-opt-sub">Connect with the Coinbase Wallet extension</div>
+                    </div>
+                    <div class="wallet-check"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                </button>
+            </div>
+
+            <button class="btn-primary" id="connectBtn" disabled>
+                <span class="spinner"></span>
+                <span id="connectLabel">Select a wallet</span>
+            </button>
+
+            <div class="auth-hint">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#71717a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                Connecting shares your public address. The next step may request a message signature for this browser session; it is not a blockchain transaction. This build cannot prepare or send transactions.
+            </div>
+        </div>
+
+        <!-- STEP 2: message signature for browser session -->
+        <div id="stepSign" class="hidden">
+            <div class="auth-badge"><span class="dot"></span> Message signature</div>
+            <h2 class="auth-title" style="margin-top:0.67em">Sign a message</h2>
+            <p class="auth-desc">Sign a message to set up this browser session. This is separate from a blockchain transaction; check the message shown by your wallet before signing.</p>
+
+            <div class="connected-chip">
+                <div class="cc-avatar"></div>
+                <div class="cc-body">
+                    <div class="cc-addr" id="ccAddr">0x…</div>
+                    <div class="cc-meta" id="ccMeta">Connected</div>
+                </div>
+                <span class="cc-live"></span>
+            </div>
+
+            <button class="btn-primary" id="signBtn">
+                <span class="spinner"></span>
+                <span id="signLabel">Sign the message</span>
+            </button>
+
+            <div class="step-note"><a href="#" id="switchWallet" style="color:var(--muted);text-decoration:underline;">Use a different wallet</a></div>
+        </div>
+
+        <div class="banner" id="banner"></div>
+
+        <div class="auth-alt">Don't have a wallet? <a href="https://ethereum.org/en/wallets/find-wallet/" target="_blank" rel="noopener">Get one</a></div>
+    </div>
+</div>
+
+<script type="module">
+import { Vantoris } from './vantoris-web3.js';
+
+const listEl = document.getElementById('walletList');
+const connectBtn = document.getElementById('connectBtn');
+const connectLabel = document.getElementById('connectLabel');
+const signBtn = document.getElementById('signBtn');
+const signLabel = document.getElementById('signLabel');
+const banner = document.getElementById('banner');
+const stepConnect = document.getElementById('stepConnect');
+const stepSign = document.getElementById('stepSign');
+let selected = null;
+
+function showBanner(kind, msg) {
+    banner.className = 'banner show ' + kind;
+    const icon = kind === 'error'
+        ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>'
+        : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>';
+    banner.innerHTML = icon + '<span>' + msg + '</span>';
+}
+function hideBanner() { banner.className = 'banner'; }
+
+// Show "Detected" when an injected provider is present
+if (Vantoris.hasInjected()) {
+    const t = document.getElementById('mmTag'); if (t) t.style.display = 'inline-block';
+}
+
+// If already authenticated with a live wallet, go straight to the app
+(async () => {
+    if (Vantoris.isAuthenticated()) {
+        const st = await Vantoris.eagerReconnect();
+        if (st) { window.location.href = './app.html'; }
+    }
+})();
+
+listEl.querySelectorAll('.wallet-opt').forEach(opt => {
+    opt.addEventListener('click', () => {
+        listEl.querySelectorAll('.wallet-opt').forEach(o => o.classList.remove('selected'));
+        opt.classList.add('selected');
+        selected = { method: opt.dataset.method, wallet: opt.dataset.wallet, name: opt.dataset.name };
+        connectBtn.disabled = false;
+        connectLabel.textContent = 'Connect ' + selected.name;
+        hideBanner();
+    });
+});
+
+const isMobileDevice = Vantoris.isMobile();
+
+connectBtn.addEventListener('click', async () => {
+    if (!selected || connectBtn.classList.contains('loading')) return;
+    hideBanner();
+
+    // Mobile + no extension for an "injected-only" wallet → deep-link into
+    // that wallet's own in-app browser instead of failing outright.
+    if (selected.method === 'injected' && !Vantoris.hasInjected() && isMobileDevice) {
+        connectBtn.classList.add('loading');
+        connectLabel.textContent = 'Opening ' + selected.name + '…';
+        Vantoris.deepLinkToWallet(selected.wallet);
+        return; // page is navigating away, nothing else to do
+    }
+
+    connectBtn.classList.add('loading');
+    connectLabel.textContent = selected.method === 'walletconnect' ? 'Opening WalletConnect…' : 'Connecting to ' + selected.name + '…';
+    try {
+        const st = selected.method === 'walletconnect'
+            ? await Vantoris.connectWalletConnect()
+            : await Vantoris.connectInjected();
+        document.getElementById('ccAddr').textContent = Vantoris.shortAddr(st.address);
+        document.getElementById('ccMeta').textContent = selected.name + ' · ' + Vantoris.chainMeta(st.chainId).name;
+        stepConnect.classList.add('hidden');
+        stepSign.classList.remove('hidden');
+        hideBanner();
+    } catch (e) {
+        connectBtn.classList.remove('loading');
+        connectLabel.textContent = 'Connect ' + selected.name;
+        if (e && e.code === 'NO_WALLET' && isMobileDevice) {
+            showBanner('info', 'No wallet found in this browser. Try "WalletConnect" below, or open this page from inside your wallet app.');
+        } else {
+            showBanner('error', e.message || 'Could not connect.');
+        }
+    }
+});
+
+signBtn.addEventListener('click', async () => {
+    if (signBtn.classList.contains('loading')) return;
+    hideBanner();
+    signBtn.classList.add('loading');
+    signLabel.textContent = 'Check your wallet…';
+    try {
+        await Vantoris.signIn();
+        signLabel.textContent = 'Signed in — redirecting…';
+        window.location.href = './app.html';
+    } catch (e) {
+        signBtn.classList.remove('loading');
+        signLabel.textContent = 'Sign the message';
+        showBanner('error', e.message || 'Sign-in failed.');
+    }
+});
+
+document.getElementById('switchWallet').addEventListener('click', async (e) => {
+    e.preventDefault();
+    await Vantoris.disconnect();
+    stepSign.classList.add('hidden');
+    stepConnect.classList.remove('hidden');
+    connectBtn.classList.remove('loading');
+    connectLabel.textContent = selected ? 'Connect ' + selected.name : 'Select a wallet';
+    hideBanner();
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1d2a">
+  <meta name="description" content="Vantoris explores AI-assisted preparation of supported EVM transfers, with details to review before wallet approval. Live operation is unverified.">
+  <title>Vantoris | AI-Assisted Transfer Review</title>
+  <link rel="icon" type="image/svg+xml" href="./vantoris-alternative-mark.svg">
+  <link rel="stylesheet" href="./vantoris.css">
+</head>
+<body class="marketing">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand-lockup" href="./index.html" aria-label="Vantoris home"><img class="vantoris-wordmark" src="./vantoris-alternative.svg" alt="Vantoris" width="144" height="47"></a>
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation"><span></span><span></span><span></span></summary>
+        <div class="mobile-menu-panel">
+          <a href="#how-it-works">How it works</a>
+          <a href="./technical-overview.html">Technical overview</a>
+          <a href="./whitepaper.html">Whitepaper</a>
+          <a href="./tokenomics.html">Tokenomics</a>
+          <a href="#how-it-works">How it works</a>
+        </div>
+      </details>
+      <div class="desktop-links">
+        <a href="#how-it-works">How it works</a>
+        <a href="./technical-overview.html">Technical overview</a>
+        <a href="./whitepaper.html">Whitepaper</a>
+        <a href="./tokenomics.html">Tokenomics</a>
+      </div>
+      <a class="button button-primary nav-action" href="./technical-overview.html">Read technical overview <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Private Sepolia staging · read-only</p>
+          <h1>Explore Vantoris in a <em>read-only test environment.</em></h1>
+          <p class="hero-lede">This private staging build is limited to Sepolia and informational browsing. Wallet transaction preparation, confirmation, sending, and all ERC-20 interactions are disabled. AI remains offline until the historical provider key is confirmed rotated or revoked and a separate staging key is approved.</p>
+          <p class="hero-note" role="note">Private staging only. Sepolia is the sole allowed network; use test assets only. No wallet sends, confirmations, or ERC-20 interactions are enabled.</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="./technical-overview.html">Read technical overview <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note"><span aria-hidden="true">ⓘ</span> The AI assistant is intentionally unavailable in this staging release.</p>
+        </div>
+
+        <div class="preview-card" aria-label="Illustrative transaction review flow">
+          <div class="preview-topline"><span class="preview-label">REVIEW BEFORE YOU SIGN</span><span class="preview-state"><i></i> Illustrative flow</span></div>
+          <div class="preview-title-row"><div class="preview-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>Read-only site preview</strong><small>Details stay visible for your review</small></div></div>
+          <div class="preview-fields">
+            <div><span>Asset & amount</span><b>Review the requested value</b></div>
+            <div><span>Network</span><b>Confirm the selected chain</b></div>
+            <div><span>Recipient</span><b>Check the destination address</b></div>
+          </div>
+          <div class="preview-footer"><span class="wallet-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H19v14H6.5A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.6"/><path d="M4 8h15M15.5 13h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>Wallet transaction requests are disabled</span><span class="arrow-right" aria-hidden="true">→</span></div>
+          <div class="flow-rail" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="principle-strip" aria-label="Product principle">
+      <div class="principle-inner"><span>AI helps structure the request.</span><b aria-hidden="true">/</b><span>You review the details.</span><b aria-hidden="true">/</b><span>Your wallet keeps the final say.</span></div>
+    </section>
+
+    <section class="content-section" id="how-it-works">
+      <div class="section-heading">
+        <p class="eyebrow">A simple, visible sequence</p>
+        <h2>Private staging—<br><em>read-only by design.</em></h2>
+        <p>The site is deployed only as a private, loopback-only staging service. DNS, HTTPS, and authenticated external access are not configured.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-index">01</span><div class="step-glyph" aria-hidden="true">↗</div><h3>Describe</h3><p>Describe a supported transfer in everyday language.</p></article>
+        <article class="step-card"><span class="step-index">02</span><div class="step-glyph" aria-hidden="true">⌕</div><h3>Review</h3><p>Check the proposed asset, amount, network, recipient and estimated fee. If anything is unclear, stop and verify it.</p></article>
+        <article class="step-card"><span class="step-index">03</span><div class="step-glyph" aria-hidden="true">✓</div><h3>Decide</h3><p>If you choose to continue, your connected wallet opens a transaction request. Review it there; you can reject it.</p></article>
+      </div>
+    </section>
+
+    <section class="scope-section" id="product-scope">
+      <div class="scope-copy">
+        <p class="eyebrow">Built around review</p>
+        <h2>Useful clarity.<br><em>No hidden hand-off.</em></h2>
+        <p>This staging release permits only read-only Sepolia inspection. All transaction preparation, confirmation, sending, and ERC-20 interaction paths are disabled.</p>
+        <a class="button button-outline" href="./technical-overview.html">Read the technical overview <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="scope-list">
+        <div><span class="scope-number">01</span><div><strong>Wallet connection</strong><p>Browser-wallet connection is limited to Sepolia and has not been live-tested.</p></div><span class="scope-mark">↗</span></div>
+        <div><span class="scope-number">02</span><div><strong>Transfer preparation</strong><p>Native-asset display is read-only; all ERC-20 interactions and transaction flows are disabled.</p></div><span class="scope-mark">↗</span></div>
+        <div><span class="scope-number">03</span><div><strong>Explicit review</strong><p>No transaction preview, confirmation, or gas-estimation flow is enabled in this staging build.</p></div><span class="scope-mark">↗</span></div>
+        <p class="scope-caveat">Swaps, bridges and staking are not supported in this source snapshot. Contract generation, independent security auditing and transaction simulation are not verified as available features.</p>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-card"><div><p class="eyebrow">Keep the decision yours</p><h2>Explore the site<br>without transactions.</h2></div><a class="button button-light" href="./technical-overview.html">Read the technical overview <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand-lockup" href="./index.html" aria-label="Vantoris home"><img class="vantoris-wordmark" src="./vantoris-alternative.svg" alt="Vantoris" width="132" height="43"></a>
+    <p>This private staging build is Sepolia-only and read-only. Use test assets only; wallet sends and all ERC-20 interactions are disabled. The site is not public or production-ready.</p>
+    <div class="footer-links"><a href="./technical-overview.html">Technical overview</a><a href="./whitepaper.html">Whitepaper</a><a href="./tokenomics.html">Tokenomics</a></div>
+    <small>© Vantoris · private loopback-only staging · not publicly accessible.</small>
+  </footer>
+</body>
+</html>

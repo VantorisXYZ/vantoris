@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vantoris mark">
+  <rect width="64" height="64" rx="18" fill="#0b1d2a"/>
+  <path d="M17 19h8l7 18 7-18h8L35.3 45h-6.6L17 19Z" fill="#eaf6f1"/>
+  <circle cx="48" cy="43" r="5" fill="#39c3a1"/>
+  <path d="M42 39.5 37.7 36" stroke="#39c3a1" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0b1d2a">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Review project-stated allocation and vesting figures. The VANTORIS display label does not verify on-chain settings or deployment.">
+<title>Vantoris Tokenomics | Project-Stated Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07050d;--surface:#110b1e;--surface2:#181027;--border:#2b2140;--p:#8b5cf6;--p2:#c4b5fd;--text:#f7f4ff;--muted:#b2a8c8;--dim:#756b8b;--green:#34d399;--d:'Space Grotesk',sans-serif;--b:'Inter',sans-serif;--m:'JetBrains Mono',monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#8b5cf626,transparent 62%),radial-gradient(700px 400px at 0 30%,#d946ef12,transparent 60%),var(--bg);color:var(--text);font:16px/1.7 var(--b)}a{color:inherit}.shell{display:flex;min-height:100vh}.side{position:sticky;top:0;height:100vh;width:255px;flex:0 0 255px;padding:26px 20px;border-right:1px solid var(--border);background:#07050dcc;backdrop-filter:blur(14px)}.brand{display:flex;gap:11px;align-items:center;text-decoration:none;margin-bottom:30px}.brand img{width:42px;height:42px;border-radius:50%;object-fit:cover}.brand b{font:700 18px var(--d)}.brand small{display:block;color:var(--dim);font:9px var(--m);letter-spacing:.14em}.toc{display:flex;flex-direction:column;gap:3px}.toc a{padding:9px 11px;border-left:2px solid transparent;border-radius:8px;text-decoration:none;color:var(--muted);font-size:13px}.toc a:hover,.toc a.active{color:#fff;background:#8b5cf612;border-left-color:var(--p)}.sidefoot{position:absolute;bottom:25px;color:var(--dim);font:10px/1.7 var(--m)}.sidefoot strong{color:var(--p2);font-weight:500}main{flex:1;min-width:0}section{padding:88px 7vw;border-bottom:1px solid var(--border)}.inner{max-width:980px;margin:auto}.ey{font:11px var(--m);letter-spacing:.16em;text-transform:uppercase;color:var(--p2);display:flex;gap:10px;align-items:center;margin-bottom:16px}.ey:before{content:"";width:24px;height:1px;background:var(--p2)}h1,h2,h3{font-family:var(--d);line-height:1.12;letter-spacing:-.02em;margin:0}h1{font-size:clamp(44px,6vw,76px)}h2{font-size:clamp(28px,4vw,40px)}.lede{color:var(--muted);font-size:18px;max-width:760px}.hero{min-height:82vh;display:flex;align-items:center}.heroGrid{display:grid;grid-template-columns:1fr 330px;gap:55px;align-items:center}.gradient{background:linear-gradient(105deg,#fff,#c9b5ff 52%,#e879f9);-webkit-background-clip:text;background-clip:text;color:transparent}.logo{width:300px;aspect-ratio:1;padding:16px;border-radius:50%;background:#8b5cf615;box-shadow:0 0 90px #8b5cf624}.logo img{width:100%;height:100%;border-radius:50%;object-fit:cover}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:32px}.stat{text-align:center;border:1px solid var(--border);border-radius:12px;padding:16px;background:var(--surface)}.stat small{display:block;font:9px var(--m);color:var(--dim);text-transform:uppercase}.stat b{display:block;color:#e8d6ff;font:700 17px var(--d);margin-top:6px}.allocation{display:grid;grid-template-columns:300px 1fr;gap:55px;align-items:center;margin-top:35px}.donut{width:280px;height:280px;border-radius:50%;background:conic-gradient(#8b5cf6 0 25%,#4f7cff 25% 45%,#38bdf8 45% 60%,#34d399 60% 70%,#f0b429 70% 80%,#f472b6 80% 90%,#94a3b8 90% 95%,#c084fc 95% 100%);position:relative;margin:auto}.donut:after{content:"";position:absolute;inset:42px;border-radius:50%;background:var(--bg)}.dc{position:absolute;inset:42px;z-index:1;display:grid;place-content:center;text-align:center}.dc small{font:10px var(--m);color:var(--dim)}.dc b{font:19px var(--d);margin:4px 0}.legend{display:grid;grid-template-columns:1fr 1fr;gap:5px 20px}.leg{padding:11px 0;border-bottom:1px solid var(--border);font-size:12.5px}.leg b{display:flex;justify-content:space-between;gap:10px}.leg b span{color:var(--p2);font-family:var(--m)}.leg em{font-style:normal;color:var(--p2);font-family:var(--m)}.leg>span{display:block;color:var(--dim);font-size:11px;margin-top:3px}.table{margin-top:38px;border:1px solid var(--border);border-radius:14px;overflow:hidden}.row{display:grid;grid-template-columns:1.35fr .45fr 2fr;gap:14px;padding:13px 17px;border-bottom:1px solid var(--border);font-size:12.5px}.row:last-child{border:0}.row.head{background:var(--surface2);font:10px var(--m);color:var(--dim);text-transform:uppercase}.pct{color:var(--p2);font-family:var(--m)}.card{border:1px solid var(--border);border-radius:15px;padding:25px;background:linear-gradient(180deg,#181027e8,#110b1ee8)}.card p{color:var(--muted);font-size:14px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.call{margin-top:25px;padding:18px 20px;border:1px dashed #49376e;border-radius:12px;color:var(--muted);background:#8b5cf60b;font-size:13px}.call strong{color:var(--p2)}footer{padding:28px 7vw;color:var(--dim);font:10px var(--m);display:flex;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:1050px){.side{display:none}.heroGrid{grid-template-columns:1fr}.logo{width:240px}.allocation{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}section{padding:68px 28px}}
+@media(max-width:650px){section{padding:56px 20px}.hero{min-height:auto}.hero h1{font-size:43px}.lede{font-size:16px}.logo{width:210px}.legend,.grid2{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:3px}.row.head{display:none}.stats{grid-template-columns:1fr 1fr}}
+</style>
+  <link rel="stylesheet" href="./vantoris.css">
+  <link rel="icon" type="image/svg+xml" href="./vantoris-alternative-mark.svg">
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+  <a class="brand" href="./index.html"><img src="./vantoris-alternative-mark.svg" alt="Vantoris"><span><b>Vantoris</b><small>TOKENOMICS</small></span></a>
+  <nav class="toc">
+    <a href="#overview">Overview</a>
+    <a href="#allocation">Token Allocation</a>
+    <a href="#distribution">Distribution</a>
+    <a href="#vesting">Vesting</a>
+  </nav>
+  <div class="sidefoot">Vantoris<br><strong>Token allocation & vesting</strong></div>
+</aside>
+
+<main>
+  <div class="project-note"><strong>Token information note.</strong> Figures on this page reproduce the project-stated token model. The VANTORIS label is display-only; this change does not alter or verify contract or on-chain token settings, deployment, issuance, allocation execution or exchange availability.</div>
+<section id="overview" class="hero">
+  <div class="inner heroGrid">
+    <div>
+      <div class="ey">Vantoris · Tokenomics</div>
+      <h1>Project-stated <span class="gradient">token model</span></h1>
+      <p class="lede">The figures below reproduce the project-stated allocation and vesting model. They have not been independently verified against a deployed contract, issuance, market or exchange. VANTORIS is a display label only; it does not establish the on-chain symbol or deployment status.</p>
+      <div class="call"><strong>Total Supply:</strong> 1,000,000,000 VANTORIS</div>
+    </div>
+    <div><div class="logo"><img src="./vantoris-alternative-mark.svg" alt="Vantoris logo"></div></div>
+  </div>
+</section>
+
+<section id="allocation"><div class="inner">
+  <div class="ey">01 · Token Allocation</div>
+  <h2>1,000,000,000 VANTORIS</h2>
+  <p class="lede">The project-stated model allocates the total supply across ecosystem growth, treasury, team, liquidity, strategic investors, marketing and growth, public sale, and advisors. These categories are not verified against an on-chain deployment.</p>
+
+  <div class="allocation">
+    <div class="donut"><div class="dc"><small>TOTAL SUPPLY</small><b>1,000,000,000</b><small>VANTORIS</small></div></div>
+    <div class="legend">
+      <div class="leg"><b>Ecosystem & Community <em>25%</em></b><span>Community incentives, grants, ecosystem growth & partnerships</span></div>
+      <div class="leg"><b>Treasury <em>20%</em></b><span>Long-term development, strategic initiatives, operations</span></div>
+      <div class="leg"><b>Team <em>15%</em></b><span>Core team and contributors</span></div>
+      <div class="leg"><b>Liquidity <em>10%</em></b><span>Liquidity across CEXs, DEXs and liquidity pools</span></div>
+      <div class="leg"><b>Strategic Investors <em>10%</em></b><span>Partners and early backers</span></div>
+      <div class="leg"><b>Marketing & Growth <em>10%</em></b><span>Marketing campaigns, adoption programs, growth initiatives</span></div>
+      <div class="leg"><b>Public Sale <em>5%</em></b><span>Public token distribution during TGE</span></div>
+      <div class="leg"><b>Advisors <em>5%</em></b><span>Strategic advisors and supporters</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="distribution"><div class="inner">
+  <div class="ey">02 · Distribution Overview</div>
+  <h2>Key Token Metrics</h2>
+  <div class="stats">
+    <div class="stat"><small>TGE Price</small><b>$0.008</b></div>
+    <div class="stat"><small>Initial Circulating</small><b>180M</b></div>
+    <div class="stat"><small>Circulating</small><b>18%</b></div>
+    <div class="stat"><small>Initial Market Cap</small><b>$1.44M</b></div>
+    <div class="stat"><small>FDV</small><b>$8M</b></div>
+  </div>
+  <div class="table">
+    <div class="row head"><div>Allocation</div><div>%</div><div>Purpose</div></div>
+    <div class="row"><div>Ecosystem & Community</div><div class="pct">25%</div><div>Community incentives, grants, ecosystem growth & partnerships</div></div>
+    <div class="row"><div>Treasury</div><div class="pct">20%</div><div>Long-term development, strategic initiatives, operations</div></div>
+    <div class="row"><div>Team</div><div class="pct">15%</div><div>Core team and contributors</div></div>
+    <div class="row"><div>Liquidity</div><div class="pct">10%</div><div>Liquidity across CEXs, DEXs and liquidity pools</div></div>
+    <div class="row"><div>Strategic Investors</div><div class="pct">10%</div><div>Partners and early backers</div></div>
+    <div class="row"><div>Marketing & Growth</div><div class="pct">10%</div><div>Marketing campaigns, adoption programs, growth initiatives</div></div>
+    <div class="row"><div>Public Sale</div><div class="pct">5%</div><div>Public token distribution during TGE</div></div>
+    <div class="row"><div>Advisors</div><div class="pct">5%</div><div>Strategic advisors and supporters</div></div>
+  </div>
+</div></section>
+
+<section id="vesting"><div class="inner">
+  <div class="ey">03 · Vesting</div>
+  <h2>Vesting & Unlock Schedule</h2>
+  <div class="table">
+    <div class="row head"><div>Allocation</div><div>%</div><div>Vesting / Unlock Schedule</div></div>
+    <div class="row"><div>Ecosystem & Community</div><div class="pct">25%</div><div>Released progressively based on ecosystem growth, community incentives, grants and partnerships.</div></div>
+    <div class="row"><div>Treasury</div><div class="pct">20%</div><div>Locked and used at the discretion of the team for long-term growth.</div></div>
+    <div class="row"><div>Team</div><div class="pct">15%</div><div>12-month cliff, 24-month linear vesting.</div></div>
+    <div class="row"><div>Liquidity</div><div class="pct">10%</div><div>Unlocked at TGE and used for liquidity provision.</div></div>
+    <div class="row"><div>Strategic Investors</div><div class="pct">10%</div><div>10% unlocked at TGE, 3-month cliff, 12-month linear vesting.</div></div>
+    <div class="row"><div>Marketing & Growth</div><div class="pct">10%</div><div>10% unlocked at TGE, remainder linear over 18 months.</div></div>
+    <div class="row"><div>Public Sale</div><div class="pct">5%</div><div>Unlocked at TGE.</div></div>
+    <div class="row"><div>Advisors</div><div class="pct">5%</div><div>6-month cliff, 18-month linear vesting.</div></div>
+  </div>
+  <div class="call"><strong>Owner confirmation pending:</strong> These project-stated figures are not independently verified. Current vesting status, official update channels and any revisions have not been confirmed for publication.</div>
+</div></section>
+
+<footer><span>© 2026 Vantoris.</span><span>Project-stated model; not independently verified.</span></footer>
+</main></div>
+</body>
+</html>

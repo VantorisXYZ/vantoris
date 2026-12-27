@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320" role="img" aria-labelledby="title desc">
+  <title id="title">Vantoris — geometric aperture logo</title>
+  <desc id="desc">A flat, angular hexagonal portal mark in midnight navy with a sea-glass teal segment, paired with the VANTORIS wordmark. Transparent background.</desc>
+  <g id="symbol" transform="translate(135 30)">
+    <path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#102630" fill-rule="evenodd"/>
+    <path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/>
+  </g>
+  <text x="415" y="194" fill="#102630" font-family="Liberation Sans, Arial, sans-serif" font-size="73" font-weight="700" letter-spacing="6.5">VANTORIS</text>
+</svg>

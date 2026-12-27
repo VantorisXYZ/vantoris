@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VANTORIS Tokenomics | Allocation and vesting</title>
+<meta name="description" content="VANTORIS token: 1B fixed supply, $0.008 TGE price, 18% initial circulation, allocation and vesting schedule.">
+<meta name="theme-color" content="#07141d">
+<meta property="og:title" content="VANTORIS Tokenomics | Allocation and vesting">
+<meta property="og:description" content="VANTORIS token: 1B fixed supply, $0.008 TGE price, 18% initial circulation, allocation and vesting schedule.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./vantoris-alternative-mark.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="./vantoris-alternative-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./index.html" aria-label="Vantoris home"><svg viewBox="45 20 190 220" aria-hidden="true"><path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#eef6f4" fill-rule="evenodd"/><path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/></svg>VANTORIS</a>
+    <nav class="links" aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="tokenomics.html" class="on">Tokenomics</a><a href="whitepaper.html">Whitepaper</a><a href="technical-overview.html">Technical</a></nav>
+    <a class="btn btn-p" href="./app.html">Open app</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" aria-label="Mobile"><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="tokenomics.html" class="on">Tokenomics</a><a href="whitepaper.html">Whitepaper</a><a href="technical-overview.html">Technical</a><a class="btn btn-p" href="./app.html">Open app</a></nav>
+</header>
+
+<main>
+<section class="hero" style="padding-bottom:40px">
+  <div class="wrap"><span class="pill"><i></i>Token model</span><h1>VANTORIS <span class="grad">tokenomics</span></h1><p class="lede">Fixed supply, transparent allocation, and vesting that keeps the team and advisors locked in for the long run.</p></div>
+</section>
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="metrics rv">
+  <div class="metric"><span>Total supply</span><b>1 Billion</b></div>
+  <div class="metric"><span>TGE price</span><b>$0.008</b></div>
+  <div class="metric"><span>Initial circulating</span><b>180M · 18%</b></div>
+  <div class="metric"><span>Initial market cap</span><b>$1.44M</b></div>
+  <div class="metric"><span>Fully diluted value</span><b>$8M</b></div>
+</div>
+    <div class="donutwrap rv">
+  <div class="donut"><svg viewBox="0 0 200 200" data-donut="[{&quot;n&quot;: &quot;Ecosystem & Community&quot;, &quot;v&quot;: 25, &quot;c&quot;: &quot;#35bda5&quot;}, {&quot;n&quot;: &quot;Treasury&quot;, &quot;v&quot;: 20, &quot;c&quot;: &quot;#1f7f8c&quot;}, {&quot;n&quot;: &quot;Team&quot;, &quot;v&quot;: 15, &quot;c&quot;: &quot;#d9a95c&quot;}, {&quot;n&quot;: &quot;Liquidity&quot;, &quot;v&quot;: 10, &quot;c&quot;: &quot;#7fd8c6&quot;}, {&quot;n&quot;: &quot;Strategic Investors&quot;, &quot;v&quot;: 10, &quot;c&quot;: &quot;#3f6f86&quot;}, {&quot;n&quot;: &quot;Marketing & Growth&quot;, &quot;v&quot;: 10, &quot;c&quot;: &quot;#e2766f&quot;}, {&quot;n&quot;: &quot;Public Sale&quot;, &quot;v&quot;: 5, &quot;c&quot;: &quot;#b6e9de&quot;}, {&quot;n&quot;: &quot;Advisors&quot;, &quot;v&quot;: 5, &quot;c&quot;: &quot;#8a7bd1&quot;}]" role="img" aria-label="Token allocation chart"></svg><div class="mid"><div><b>1B</b><span>TOTAL SUPPLY</span></div></div></div>
+  <div class="legend"><div><i style="background:#35bda5"></i><span>Ecosystem & Community</span><b>25%</b></div><div><i style="background:#1f7f8c"></i><span>Treasury</span><b>20%</b></div><div><i style="background:#d9a95c"></i><span>Team</span><b>15%</b></div><div><i style="background:#7fd8c6"></i><span>Liquidity</span><b>10%</b></div><div><i style="background:#3f6f86"></i><span>Strategic Investors</span><b>10%</b></div><div><i style="background:#e2766f"></i><span>Marketing & Growth</span><b>10%</b></div><div><i style="background:#b6e9de"></i><span>Public Sale</span><b>5%</b></div><div><i style="background:#8a7bd1"></i><span>Advisors</span><b>5%</b></div></div>
+</div>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Allocation &amp; vesting</span><h2>Where every token goes</h2></div>
+    <div class="tblwrap rv"><table class="tbl"><thead><tr><th>Allocation</th><th>Share</th><th>Tokens</th><th>Purpose</th><th>Unlock schedule</th></tr></thead><tbody><tr><td><span class="sw" style="background:#35bda5"></span>Ecosystem & Community</td><td>25%</td><td>250M</td><td>Community incentives, grants, ecosystem growth and partnerships</td><td>Released progressively as the ecosystem grows</td></tr><tr><td><span class="sw" style="background:#1f7f8c"></span>Treasury</td><td>20%</td><td>200M</td><td>Long-term development, strategic initiatives, operations</td><td>Locked; deployed for long-term growth</td></tr><tr><td><span class="sw" style="background:#d9a95c"></span>Team</td><td>15%</td><td>150M</td><td>Core team and contributors</td><td>12-month cliff, then 24-month linear vesting</td></tr><tr><td><span class="sw" style="background:#7fd8c6"></span>Liquidity</td><td>10%</td><td>100M</td><td>Liquidity across CEXs, DEXs and pools</td><td>Unlocked at TGE</td></tr><tr><td><span class="sw" style="background:#3f6f86"></span>Strategic Investors</td><td>10%</td><td>100M</td><td>Partners and early backers</td><td>10% at TGE, 3-month cliff, 12-month linear</td></tr><tr><td><span class="sw" style="background:#e2766f"></span>Marketing & Growth</td><td>10%</td><td>100M</td><td>Campaigns, adoption programs, growth initiatives</td><td>10% at TGE, remainder linear over 18 months</td></tr><tr><td><span class="sw" style="background:#b6e9de"></span>Public Sale</td><td>5%</td><td>50M</td><td>Public distribution at TGE</td><td>Unlocked at TGE</td></tr><tr><td><span class="sw" style="background:#8a7bd1"></span>Advisors</td><td>5%</td><td>50M</td><td>Strategic advisors and supporters</td><td>6-month cliff, then 18-month linear vesting</td></tr></tbody></table></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Unlock curve</span><h2>Scheduled supply over 48 months</h2><p>Liquidity, public sale, strategic investors, marketing, team and advisors on their stated schedules. Ecosystem and treasury release separately and are not included in this curve.</p></div>
+    <div class="chart rv"><svg id="unlock" role="img" aria-label="Scheduled circulating supply by month"></svg></div>
+  </div>
+</section>
+<section style="padding-top:0"><div class="wrap"><div class="band rv"><h2>Want the full picture?</h2><p>The whitepaper explains how the product and the token fit together.</p><div class="cta"><a class="btn btn-p" href="./whitepaper.html">Read the whitepaper</a></div></div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./index.html"><svg viewBox="45 20 190 220" aria-hidden="true"><path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#eef6f4" fill-rule="evenodd"/><path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/></svg>VANTORIS</a>
+      <p style="margin-top:16px;max-width:360px">Describe a transfer in plain language. See every detail. Sign only what you understand.</p>
+    </div>
+    <div><h4>Product</h4><a href="./index.html#how">How it works</a><a href="./index.html#features">Features</a><a href="./app.html">Open app</a></div>
+    <div><h4>Resources</h4><a href="./whitepaper.html">Whitepaper</a><a href="./tokenomics.html">Tokenomics</a><a href="./technical-overview.html">Technical overview</a></div>
+    <div class="legal"><span>© 2026 Vantoris</span><span>Testnet preview. Nothing on this site is financial advice.</span></div>
+  </div>
+</footer>
+<script src="./site.js" defer></script>
+</body>
+</html>

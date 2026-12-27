@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vantoris Suite</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="hex" aria-hidden="true"></span><div><b>Vantoris Suite</b><small data-t="tagline"></small></div></div>
+  <button type="button" class="icon-btn" id="openSide" data-tt="sidePanel" aria-label="Side panel">⇥</button>
+</header>
+<nav class="tabs" role="tablist">
+  <button type="button" class="tab active" data-tab="scan" data-t="tabs.scan" role="tab"></button>
+  <button type="button" class="tab" data-tab="chat" data-t="tabs.chat" role="tab"></button>
+  <button type="button" class="tab" data-tab="txn" data-t="tabs.txn" role="tab"></button>
+  <button type="button" class="tab" data-tab="gen" data-t="tabs.gen" role="tab"></button>
+  <button type="button" class="tab" data-tab="audit" data-t="tabs.audit" role="tab"></button>
+  <button type="button" class="tab" data-tab="watch" data-t="tabs.watch" role="tab"></button>
+  <button type="button" class="tab" data-tab="set" data-t="tabs.set" role="tab"></button>
+</nav>
+<div class="aibar hidden" id="aiBar" role="status" aria-live="polite"><span class="aibar-text" id="aiBarText"></span><button type="button" class="btn ghost sm" id="aiBarBtn"></button></div>
+
+<main>
+  <!-- SCANNER -->
+  <section class="page active" id="page-scan">
+    <h2 data-t="scanTitle"></h2><p class="hint" data-t="scanHint"></p>
+    <form class="row" id="scanForm" autocomplete="off">
+      <input id="scanIn" class="mono-in" spellcheck="false" data-tp="scanPh" maxlength="120">
+      <button class="btn pri" type="submit" id="scanBtn" data-t="scanBtn"></button>
+    </form>
+    <div id="scanOut"></div>
+  </section>
+
+  <!-- ASSISTANT -->
+  <section class="page" id="page-chat">
+    <div class="head-row"><h2 data-t="chatTitle"></h2><button type="button" class="link" id="chatClear" data-t="clear"></button></div>
+    <p class="hint" data-t="chatHint"></p>
+    <div class="chat" id="chatLog"></div>
+    <div class="composer">
+      <textarea id="chatIn" rows="2" maxlength="4000" data-tp="chatPh"></textarea>
+      <button class="btn pri" type="button" id="chatBtn" data-t="send" disabled></button>
+    </div>
+  </section>
+
+  <!-- TXT2TXN -->
+  <section class="page" id="page-txn">
+    <h2 data-t="txnTitle"></h2><p class="hint" data-t="txnHint"></p>
+    <div class="composer">
+      <textarea id="txnIn" rows="2" maxlength="500" data-tp="txnPh"></textarea>
+      <button class="btn pri" type="button" id="txnBtn" data-t="parse" disabled></button>
+    </div>
+    <div id="txnOut"></div>
+    <p class="fine" data-t="selfNote"></p>
+  </section>
+
+  <!-- GENERATOR -->
+  <section class="page" id="page-gen">
+    <h2 data-t="genTitle"></h2><p class="hint" data-t="genHint"></p>
+    <div class="chips" id="genChips"></div>
+    <textarea id="genIn" rows="5" maxlength="4000" data-tp="genPh"></textarea>
+    <div class="row between"><span class="count" id="genCount">0 / 4000</span><button class="btn pri" type="button" id="genBtn" data-t="genBtn" disabled></button></div>
+    <div class="row hidden" id="genActs"><button class="btn ghost" type="button" id="genDl" data-t="download"></button><button class="btn ghost" type="button" id="genToAudit" data-t="toAudit"></button></div>
+    <div class="md" id="genOut"></div>
+  </section>
+
+  <!-- AUDIT -->
+  <section class="page" id="page-audit">
+    <h2 data-t="audTitle"></h2><p class="hint" data-t="audHint"></p>
+    <textarea id="audIn" rows="9" maxlength="60000" class="mono-in" spellcheck="false" data-tp="audPh"></textarea>
+    <div class="row between"><span class="count" id="audCount">0 / 60000</span><button class="btn pri" type="button" id="audBtn" data-t="audBtn" disabled></button></div>
+    <div class="row hidden" id="audActs"><button class="btn ghost" type="button" id="audCopy" data-t="copyReport"></button></div>
+    <div class="md" id="audOut"></div>
+  </section>
+
+  <!-- WATCHLIST -->
+  <section class="page" id="page-watch">
+    <h2 data-t="watchTitle"></h2><p class="hint" data-t="watchHint"></p>
+    <form class="stack" id="watchForm" autocomplete="off">
+      <input id="watchIn" class="mono-in" spellcheck="false" data-tp="watchPh" maxlength="120">
+      <div class="row"><input id="watchLabel" data-tp="labelPh" maxlength="40"><button class="btn pri" type="submit" data-t="add"></button></div>
+    </form>
+    <div id="watchMsg" class="msg"></div>
+    <ul class="wlist" id="watchList"></ul>
+    <div class="row between"><span class="fine" data-t="watchQuota"></span><button class="btn ghost" type="button" id="watchCheck" data-t="checkNow"></button></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="page" id="page-set">
+    <h2 data-t="setTitle"></h2>
+    <div class="card">
+      <div class="lbl" data-t="protection"></div>
+      <label class="sw"><input type="checkbox" id="setIM"><span data-t="intentMatch"></span></label>
+      <label class="sw"><input type="checkbox" id="setAutoScan"><span data-t="autoScan"></span></label>
+      <label class="sw"><input type="checkbox" id="setPhish"><span data-t="phishing"></span></label>
+      <label class="sw"><input type="checkbox" id="setBadgesEx"><span data-t="badgesExplorers"></span></label>
+    </div>
+    <div class="card">
+      <div class="lbl"><span data-t="thisSite"></span>: <span class="mono" id="siteHost">—</span></div>
+      <label class="sw"><input type="checkbox" id="setBadgesHere" disabled><span data-t="badgesHere"></span></label>
+      <p class="fine hidden" id="siteNote" data-t="noSite"></p>
+    </div>
+    <div class="card">
+      <div class="lbl" data-t="aiAccess"></div>
+      <p class="fine" id="aiSetLine"></p>
+      <div class="row"><button class="btn pri" type="button" id="aiSetConnect" data-t="aiConnect"></button><button class="btn ghost hidden" type="button" id="aiSetOut" data-t="aiSignOut"></button></div>
+    </div>
+    <div class="card">
+      <label class="lbl" for="setAi" data-t="aiEndpoint"></label>
+      <input id="setAi" class="mono-in" spellcheck="false" maxlength="200">
+      <p class="fine" data-t="aiEndpointHint"></p>
+      <div class="row"><button class="btn pri" type="button" id="setAiSave" data-t="save"></button><button class="btn ghost" type="button" id="setAiReset" data-t="reset"></button><span class="msg" id="setAiMsg"></span></div>
+    </div>
+    <div class="card">
+      <div class="lbl" data-t="phishLists"></div>
+      <label class="sub" for="setKnown" data-t="phishKnown"></label><textarea id="setKnown" rows="3" class="mono-in" spellcheck="false"></textarea>
+      <label class="sub" for="setBlocked" data-t="phishBlocked"></label><textarea id="setBlocked" rows="3" class="mono-in" spellcheck="false"></textarea>
+      <label class="sub" for="setTrusted" data-t="phishTrusted"></label><textarea id="setTrusted" rows="3" class="mono-in" spellcheck="false"></textarea>
+      <div class="row"><button class="btn pri" type="button" id="setListsSave" data-t="save"></button><span class="msg" id="setListsMsg"></span></div>
+    </div>
+    <div class="card">
+      <div class="lbl" data-t="quota"></div>
+      <p id="quotaLine" class="fine"></p>
+      <button class="btn ghost" type="button" id="clearCache" data-t="clearCache"></button>
+    </div>
+    <div class="card">
+      <div class="lbl" data-t="extOrigin"></div>
+      <code class="block" id="extOrigin"></code>
+      <div class="lbl" data-t="about"></div>
+      <p class="fine" data-t="aboutText"></p>
+      <p class="fine">v<span id="ver"></span></p>
+    </div>
+  </section>
+</main>
+
+<script src="lib/shared.js"></script>
+<script src="lib/util.js"></script>
+<script src="lib/i18n.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

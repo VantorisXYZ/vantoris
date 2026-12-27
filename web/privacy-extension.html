@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vantoris Suite Extension Privacy Policy</title>
+<meta name="description" content="What the Vantoris Suite browser extension stores on your device, what it sends to vantoris.xyz, and what it never touches.">
+<meta name="theme-color" content="#07141d">
+<meta property="og:title" content="Vantoris Suite Extension Privacy Policy">
+<meta property="og:description" content="What the Vantoris Suite browser extension stores on your device, what it sends to vantoris.xyz, and what it never touches.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.vantoris.xyz/vantoris-alternative-mark.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="./vantoris-alternative-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./site.css?v=20261215b">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./index.html" aria-label="Vantoris home"><svg viewBox="45 20 190 220" aria-hidden="true"><path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#eef6f4" fill-rule="evenodd"/><path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/></svg>VANTORIS</a>
+    <nav class="links" aria-label="Main"><a class="nav-hot" href="scanner.html"><i></i>Wallet Scanner</a><a href="index.html#intent-match">Intent Match</a><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="tokenomics.html">Tokenomics</a><a href="whitepaper.html">Whitepaper</a><a href="technical-overview.html">Technical</a><a href="index.html#team">Team</a></nav>
+    <a class="btn btn-g nav-app" href="./app.html">Open app</a><a class="btn btn-p" href="./scanner.html">Scan a wallet</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" aria-label="Mobile"><a class="nav-hot" href="scanner.html"><i></i>Wallet Scanner</a><a href="index.html#intent-match">Intent Match</a><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="tokenomics.html">Tokenomics</a><a href="whitepaper.html">Whitepaper</a><a href="technical-overview.html">Technical</a><a href="index.html#team">Team</a><a class="btn btn-p" href="./scanner.html">Scan a wallet</a><a class="btn btn-g" href="./app.html">Open app</a></nav>
+</header>
+
+<main>
+<section class="hero" style="padding-bottom:30px"><div class="wrap"><span class="pill"><i></i>Browser extension · v1.1</span><h1>Extension <span class="grad">privacy policy</span></h1><p class="lede">What the Vantoris Suite extension for Chrome and Microsoft Edge keeps on your device, what it sends to vantoris.xyz, and what it never touches.</p></div></section>
+<section style="padding-top:10px"><div class="wrap narrow prose api">
+  <p><b>Effective date:</b> December 1, 2026. This policy covers the Vantoris Suite browser extension (&ldquo;the extension&rdquo;). The website at www.vantoris.xyz and its web app are covered by their own terms.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>The extension never asks for, reads, stores or sends private keys, seed phrases or passwords. Every transaction or signature is approved in your own wallet.</li>
+    <li>Most of the work happens on your device. The extension talks to one server only: <code>www.vantoris.xyz</code>.</li>
+    <li>We do not sell or rent your data, do not use it for advertising or credit decisions, and the extension contains no analytics, tracking or ads.</li>
+  </ul>
+
+  <h2>What stays on your device</h2>
+  <p>The extension saves the following in your browser&rsquo;s extension storage (<code>chrome.storage.local</code>). It is not synced to your account and is removed when you uninstall the extension.</p>
+  <ul>
+    <li>Your settings (Intent Match, automatic address checks, scam-site warnings, address badges, trusted and blocked domains, sites you enabled badges on, AI endpoint).</li>
+    <li>Recent Scanner results (up to 200, refreshed after about 6 hours) and local counters for the Scanner&rsquo;s daily and per-minute limits.</li>
+    <li>Your watchlist: up to 5 wallet addresses or ENS names, the labels you give them and their latest risk scores.</li>
+    <li>Your AI sign-in: the wallet address you verified, a session token and its expiry (24 hours), and your remaining daily AI messages.</li>
+    <li>Your last 30 Assistant messages, the last tab you opened and the last address you scanned, so the panel reopens where you left it.</li>
+    <li>Details of the last transaction you sent through Txt2Txn (transaction hash, network, recipient and amount), so it can show you the status link.</li>
+  </ul>
+
+  <h2>What happens on the web pages you visit</h2>
+  <p>To protect you, the extension runs on http and https pages. On those pages it:</p>
+  <ul>
+    <li><b>Intent Match:</b> pauses signing and transaction requests that a site sends to your wallet, decodes them locally and compares them with what you say you meant to do. The request itself is never sent to us.</li>
+    <li><b>Scam-site warnings:</b> compares the site&rsquo;s domain name with a built-in list of popular Web3 sites, locally. Domain names are not sent to us.</li>
+    <li><b>Address badges:</b> on block explorers (and on sites you turn badges on for) it finds wallet addresses in the page and shows risk scores it already has on your device.</li>
+  </ul>
+  <p>The extension does not read or collect page content, form entries, browsing history or cookies beyond what these features need to work in the page.</p>
+
+  <h2>What is sent to vantoris.xyz</h2>
+  <ul>
+    <li><b>Wallet Scanner:</b> the wallet address or ENS name to check. This happens when you scan an address, press &ldquo;Check&rdquo; on an address badge, add or refresh a watchlist wallet (automatic re-checks every 6 hours), resolve an ENS name in Txt2Txn, or, while Intent Match is checking a request, for the recipient or spender address (you can turn this off in Settings). The server looks the address up in public blockchain data sources (for example block explorers, public RPC nodes and GoPlus security data) to build the risk score.</li>
+    <li><b>AI features</b> (Assistant, Txt2Txn, Contract Generator, Audit): the text you type or paste, the AI tool you chose, and your AI session token. The server checks your daily allowance and forwards the text to our AI provider, ChainGPT, to produce the answer. Each question is sent on its own, without server-side chat history.</li>
+    <li><b>AI sign-in:</b> you open www.vantoris.xyz/ai-auth and sign a free, gas-less message with your own wallet to prove you own it. That page hands the resulting session token to the extension. Your public wallet address is part of the token.</li>
+  </ul>
+  <p>Like any website, our server sees your IP address and browser user agent when the extension connects. Our web server&rsquo;s access logs (which include the requested address for Scanner lookups) are kept for about 14 days for security and abuse prevention. For AI limits the server keeps a daily counter per wallet address and per network; network counters use a keyed hash, not the raw IP address. We do not store the text of your AI questions or answers on our server.</p>
+
+  <h2>Third parties</h2>
+  <ul>
+    <li><b>ChainGPT</b> processes the text of AI requests to generate answers, under its own terms.</li>
+    <li><b>Public blockchain data providers</b> receive the wallet address being scanned. Wallet addresses and their on-chain activity are public by nature.</li>
+    <li><b>Your wallet</b> (for example MetaMask) receives transactions you choose to send with Txt2Txn, and signs nothing without your approval.</li>
+  </ul>
+  <p>We do not share your data with anyone else, except where required by law.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>storage</code>: saves the settings, cache and lists described above on your device.</li>
+    <li><code>alarms</code>: re-checks your watchlist every 6 hours.</li>
+    <li><code>notifications</code>: tells you when a watched wallet&rsquo;s risk changes or a Txt2Txn transaction is sent.</li>
+    <li><code>sidePanel</code>: lets you open Vantoris in the browser side panel.</li>
+    <li><code>activeTab</code>: lets the panel work with the tab you are looking at (hand a Txt2Txn transfer to the wallet in that tab, show its site in Settings) after you open Vantoris.</li>
+    <li>Access to <code>https://www.vantoris.xyz/*</code>: the Scanner and AI requests above.</li>
+    <li>Content scripts on http and https pages: Intent Match, scam-site warnings and address badges, as described above.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Turn Intent Match, automatic address checks, scam-site warnings and address badges on or off in the extension&rsquo;s Settings.</li>
+    <li>Clear the Scanner cache in Settings, remove watchlist wallets, or sign out of AI at any time.</li>
+    <li>Uninstall the extension to remove everything it stored on your device.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The extension is not directed at children under 13, and we do not knowingly collect their data.</p>
+
+  <h2>Changes</h2>
+  <p>If the extension starts handling data in a new way, we will update this page and the effective date before that version is released.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: email <a href="mailto:support@vantoris.xyz">support@vantoris.xyz</a>, see our <a href="./support.html">Support page</a>, or reach the Vantoris team on <a href="https://t.me/vantorisAI" target="_blank" rel="noopener noreferrer">Telegram</a> or <a href="https://x.com/Vantoris_xyz" target="_blank" rel="noopener noreferrer">X</a>, or visit <a href="https://www.vantoris.xyz">www.vantoris.xyz</a>.</p>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./index.html"><svg viewBox="45 20 190 220" aria-hidden="true"><path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#eef6f4" fill-rule="evenodd"/><path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/></svg>VANTORIS</a>
+      <p style="margin-top:16px;max-width:360px">Txt2Txn, a Web3 assistant, contract generation and AI audit in one app. Sign only what you understand.</p>
+    </div>
+    <div><h4>Product</h4><a href="./index.html#how">How it works</a><a href="./index.html#features">Features</a><a href="./scanner.html">Wallet Scanner</a><a href="./app.html">Open app</a></div>
+    <div><h4>Resources</h4><a href="./whitepaper.html">Whitepaper</a><a href="./tokenomics.html">Tokenomics</a><a href="./technical-overview.html">Technical overview</a><a href="./api.html">Scanner API</a></div>
+    <div><h4>Community</h4><a href="https://x.com/Vantoris_xyz" target="_blank" rel="noopener noreferrer">X (Twitter)</a><a href="https://t.me/vantorisAI" target="_blank" rel="noopener noreferrer">Telegram</a><a href="./support.html">Support</a></div>
+    <div class="legal"><span>© 2026 Vantoris</span><span>Testnet preview. Nothing on this site is financial advice.</span></div>
+  </div>
+</footer>
+<script src="./site.js" defer></script>
+</body>
+</html>

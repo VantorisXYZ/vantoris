@@ -1,22 +1,40 @@
 {
   "manifest_version": 3,
-  "name": "Vantoris Intent Match",
-  "short_name": "Intent Match",
-  "version": "0.2.0",
-  "description": "Checks whether a wallet request does what you meant to do, and warns about lookalike scam sites, before your wallet opens.",
+  "name": "Vantoris Suite",
+  "short_name": "Vantoris",
+  "version": "1.1.0",
+  "description": "Know what you sign: Intent Match, scam-site warnings, wallet risk scanner, address badges and Web3 AI tools. Never touches keys.",
+  "minimum_chrome_version": "116",
   "icons": {
-    "16": "icon16.png",
-    "48": "icon48.png",
-    "128": "icon128.png"
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
   },
   "action": {
-    "default_title": "Vantoris Intent Match",
-    "default_popup": "popup.html",
+    "default_title": "Vantoris Suite",
+    "default_popup": "panel.html",
     "default_icon": {
-      "16": "icon16.png",
-      "48": "icon48.png"
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
     }
   },
+  "side_panel": {
+    "default_path": "side.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://www.vantoris.xyz/*"
+  ],
   "content_scripts": [
     {
       "matches": [
@@ -24,8 +42,20 @@
         "https://*/*"
       ],
       "js": [
-        "intent-match.js",
-        "inject.js"
+        "lib/shared.js",
+        "content/bridge.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "lib/intent-match.js",
+        "content/inject.js"
       ],
       "run_at": "document_start",
       "all_frames": false,
@@ -37,10 +67,31 @@
         "https://*/*"
       ],
       "js": [
-        "phishing.js"
+        "lib/shared.js",
+        "content/phishing.js"
       ],
-      "run_at": "document_end",
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "lib/shared.js",
+        "content/badges.js"
+      ],
+      "run_at": "document_idle",
       "all_frames": false
     }
-  ]
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; connect-src https://www.vantoris.xyz https://*.vantoris.xyz"
+  },
+  "externally_connectable": {
+    "matches": [
+      "https://www.vantoris.xyz/*"
+    ]
+  }
 }

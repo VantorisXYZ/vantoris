@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vantoris | Understand every transfer before you sign</title>
+<meta name="description" content="Vantoris turns a plain-language request into a clear, reviewable EVM transfer. You see the asset, amount, network, recipient and fee, and your wallet keeps the final say.">
+<meta name="theme-color" content="#07141d">
+<meta property="og:title" content="Vantoris | Understand every transfer before you sign">
+<meta property="og:description" content="Vantoris turns a plain-language request into a clear, reviewable EVM transfer. You see the asset, amount, network, recipient and fee, and your wallet keeps the final say.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./vantoris-alternative-mark.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="./vantoris-alternative-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./index.html" aria-label="Vantoris home"><svg viewBox="45 20 190 220" aria-hidden="true"><path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#eef6f4" fill-rule="evenodd"/><path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/></svg>VANTORIS</a>
+    <nav class="links" aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="tokenomics.html">Tokenomics</a><a href="whitepaper.html">Whitepaper</a><a href="technical-overview.html">Technical</a></nav>
+    <a class="btn btn-p" href="./app.html">Open app</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" aria-label="Mobile"><a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="tokenomics.html">Tokenomics</a><a href="whitepaper.html">Whitepaper</a><a href="technical-overview.html">Technical</a><a class="btn btn-p" href="./app.html">Open app</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="pill"><i></i>Testnet preview on Sepolia</span>
+      <h1>Understand every transfer <span class="grad">before you sign.</span></h1>
+      <p class="lede">Vantoris turns a plain-language request into a clear, reviewable EVM transfer. You see the asset, amount, network, recipient and fee in one place, and your wallet keeps the final say.</p>
+      <div class="cta"><a class="btn btn-p" href="./app.html">Open the app →</a><a class="btn btn-g" href="./whitepaper.html">Read the whitepaper</a></div>
+      <div class="stats"><div><b>6</b><span>EVM networks configured</span></div><div><b>0</b><span>private keys touched</span></div><div><b>1B</b><span>VANTORIS supply</span></div></div>
+    </div>
+    <div class="mock rv" aria-label="Example transfer review">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div class="bubble">Send 0.05 ETH to my friend's address on Base</div>
+      <div class="review">
+        <div class="row"><span>Asset</span><b>ETH</b></div>
+        <div class="row"><span>Amount</span><b>0.05</b></div>
+        <div class="row"><span>Network</span><b>Base</b></div>
+        <div class="row"><span>Recipient</span><b>0x71C4…9A3f</b></div>
+        <div class="row"><span>Estimated fee</span><b>≈ 0.00002 ETH</b></div>
+      </div>
+      <div class="actions"><div class="a1">Reject</div><div class="a2">Review in wallet</div></div>
+      <div class="float"><b>●</b> Example only</div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <div class="head c rv"><span class="kicker">How it works</span><h2>Three steps. No surprises.</h2><p>The AI does the structuring. You do the deciding.</p></div>
+    <div class="cards">
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><span class="num">01 · DESCRIBE</span><h3>Say what you want</h3><p>Type a transfer the way you'd say it out loud. No hex, no contract calls, no guessing which field is which.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><span class="num">02 · REVIEW</span><h3>See every detail</h3><p>Vantoris lays out the asset, amount, network, recipient and estimated fee. If anything looks off, you stop right there.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><span class="num">03 · DECIDE</span><h3>Sign in your own wallet</h3><p>Continue and your connected wallet opens the request. Approve it or reject it. Vantoris never holds your keys.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Features</span><h2>Built around clarity and control.</h2></div>
+    <div class="cards four">
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></div><h3>Web3 Q&amp;A</h3><p>Ask about gas, networks, tokens or smart contracts and get a plain answer.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Text to transfer</h3><p>Native assets and selected ERC-20 tokens, prepared from a single sentence.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="14" rx="3"/><path d="M16 13h2M2 10h20"/></svg></div><h3>Wallet hand-off</h3><p>Injected wallets and WalletConnect. Your wallet shows the final request.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Local history</h3><p>Activity is stored in your browser on your device, not on our servers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head c rv"><span class="kicker">Networks</span><h2>Where Vantoris works</h2><p>Configured EVM networks. The preview runs on Sepolia testnet first.</p></div>
+    <div class="chips rv"><div class="chip"><i style="background:#8a9cf0"></i>Ethereum</div><div class="chip"><i style="background:#3a6df0"></i>Base</div><div class="chip"><i style="background:#4aa3e8"></i>Arbitrum One</div><div class="chip"><i style="background:#8a5cf0"></i>Polygon</div><div class="chip"><i style="background:#ef4f4f"></i>OP Mainnet</div><div class="chip"><i style="background:#35bda5"></i>Sepolia <small>testnet</small></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="rv"><span class="kicker">Security by design</span><h2>Your keys. Your decision.</h2><p>Vantoris is non-custodial. It prepares and explains; it never signs, never stores keys, and never moves funds on its own.</p><a class="btn btn-g" href="./technical-overview.html" style="margin-top:10px">Technical overview →</a></div>
+    <ul class="list rv">
+      <li><div><b>Non-custodial</b>Every transaction is approved in your own wallet.</div></li>
+      <li><div><b>No secrets in the browser</b>AI requests go through a server-side proxy; no provider key ships to the page.</div></li>
+      <li><div><b>Narrow on purpose</b>Swaps, bridges and staking are rejected rather than half-supported.</div></li>
+      <li><div><b>Hardened delivery</b>Strict Content Security Policy, origin checks and rate limits on the AI endpoint.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="token" class="alt">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Tokenomics</span><h2>VANTORIS token</h2><p>A fixed supply of one billion tokens, with long cliffs for the team and advisors.</p></div>
+    <div class="metrics rv">
+  <div class="metric"><span>Total supply</span><b>1 Billion</b></div>
+  <div class="metric"><span>TGE price</span><b>$0.008</b></div>
+  <div class="metric"><span>Initial circulating</span><b>180M · 18%</b></div>
+  <div class="metric"><span>Initial market cap</span><b>$1.44M</b></div>
+  <div class="metric"><span>Fully diluted value</span><b>$8M</b></div>
+</div>
+    <div class="donutwrap rv">
+  <div class="donut"><svg viewBox="0 0 200 200" data-donut="[{&quot;n&quot;: &quot;Ecosystem & Community&quot;, &quot;v&quot;: 25, &quot;c&quot;: &quot;#35bda5&quot;}, {&quot;n&quot;: &quot;Treasury&quot;, &quot;v&quot;: 20, &quot;c&quot;: &quot;#1f7f8c&quot;}, {&quot;n&quot;: &quot;Team&quot;, &quot;v&quot;: 15, &quot;c&quot;: &quot;#d9a95c&quot;}, {&quot;n&quot;: &quot;Liquidity&quot;, &quot;v&quot;: 10, &quot;c&quot;: &quot;#7fd8c6&quot;}, {&quot;n&quot;: &quot;Strategic Investors&quot;, &quot;v&quot;: 10, &quot;c&quot;: &quot;#3f6f86&quot;}, {&quot;n&quot;: &quot;Marketing & Growth&quot;, &quot;v&quot;: 10, &quot;c&quot;: &quot;#e2766f&quot;}, {&quot;n&quot;: &quot;Public Sale&quot;, &quot;v&quot;: 5, &quot;c&quot;: &quot;#b6e9de&quot;}, {&quot;n&quot;: &quot;Advisors&quot;, &quot;v&quot;: 5, &quot;c&quot;: &quot;#8a7bd1&quot;}]" role="img" aria-label="Token allocation chart"></svg><div class="mid"><div><b>1B</b><span>TOTAL SUPPLY</span></div></div></div>
+  <div class="legend"><div><i style="background:#35bda5"></i><span>Ecosystem & Community</span><b>25%</b></div><div><i style="background:#1f7f8c"></i><span>Treasury</span><b>20%</b></div><div><i style="background:#d9a95c"></i><span>Team</span><b>15%</b></div><div><i style="background:#7fd8c6"></i><span>Liquidity</span><b>10%</b></div><div><i style="background:#3f6f86"></i><span>Strategic Investors</span><b>10%</b></div><div><i style="background:#e2766f"></i><span>Marketing & Growth</span><b>10%</b></div><div><i style="background:#b6e9de"></i><span>Public Sale</span><b>5%</b></div><div><i style="background:#8a7bd1"></i><span>Advisors</span><b>5%</b></div></div>
+</div>
+    <div style="margin-top:40px" class="rv"><a class="btn btn-g" href="./tokenomics.html">Full vesting schedule →</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:860px">
+    <div class="head c rv"><span class="kicker">FAQ</span><h2>Questions, answered</h2></div>
+    <div class="rv">
+      <details class="q"><summary>What is Vantoris?</summary><p>An AI layer that turns plain-language requests into clear, reviewable EVM transfers, plus a Web3 Q&amp;A assistant.</p></details>
+      <details class="q"><summary>Can Vantoris move my funds?</summary><p>No. Vantoris only prepares the request. Nothing happens until you approve it in your own wallet, and you can always reject it.</p></details>
+      <details class="q"><summary>Is it live?</summary><p>Vantoris is in a testnet preview on Sepolia. Mainnet networks are configured and will open after testing.</p></details>
+      <details class="q"><summary>Does it do swaps, bridges or staking?</summary><p>Not today. Those requests are rejected so nothing unexpected reaches your wallet.</p></details>
+      <details class="q"><summary>Is the AI a security audit?</summary><p>No. Answers are informational. Always check the final request in your wallet.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap"><div class="band rv"><h2>Read the details, then decide.</h2><p>The whitepaper covers the product, architecture and token model.</p><div class="cta"><a class="btn btn-p" href="./whitepaper.html">Read the whitepaper</a><a class="btn btn-g" href="./app.html">Open the app</a></div></div></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./index.html"><svg viewBox="45 20 190 220" aria-hidden="true"><path d="M140 20 L235 75 L235 185 L140 240 L45 185 L45 75 Z M140 65 L197 98 L197 162 L140 195 L83 162 L83 98 Z" fill="#eef6f4" fill-rule="evenodd"/><path d="M140 20 L235 75 L197 98 L140 65 Z" fill="#35BDA5"/></svg>VANTORIS</a>
+      <p style="margin-top:16px;max-width:360px">Describe a transfer in plain language. See every detail. Sign only what you understand.</p>
+    </div>
+    <div><h4>Product</h4><a href="./index.html#how">How it works</a><a href="./index.html#features">Features</a><a href="./app.html">Open app</a></div>
+    <div><h4>Resources</h4><a href="./whitepaper.html">Whitepaper</a><a href="./tokenomics.html">Tokenomics</a><a href="./technical-overview.html">Technical overview</a></div>
+    <div class="legal"><span>© 2026 Vantoris</span><span>Testnet preview. Nothing on this site is financial advice.</span></div>
+  </div>
+</footer>
+<script src="./site.js" defer></script>
+</body>
+</html>
